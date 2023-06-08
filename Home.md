@@ -6,3 +6,4 @@
 4. [Inregistrarea aplicatiei]()
 5. Bug reporting si rezolvare cu pull request: [issues](https://github.com/silviusinca/ESTS/issues)
 6. [Refactoring, code standards](https://github.com/silviusinca/ESTS/tree/main/Assets/Scripts/ViolettaScripts)
+7. Comentarii cod - [cateva exemple](https://github.com/silviusinca/ESTS/blob/Razvan/exemple_comentarii.docx)

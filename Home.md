@@ -7,4 +7,5 @@
 5. Bug reporting si rezolvare cu pull request: [issues](https://github.com/silviusinca/ESTS/issues)
 6. [Refactoring, code standards](https://github.com/silviusinca/ESTS/tree/main/Assets/Scripts/ViolettaScripts)
 7. Comentarii cod - [cateva exemple](https://github.com/silviusinca/ESTS/blob/Razvan/exemple_comentarii.docx)
-8. Folosirea unui tool de AI: [DALL-E](https://labs.openai.com/) - pentru generarea unor imagini din joc
+8. Design Patterns - [Singleton la inventar](https://github.com/silviusinca/ESTS/tree/main/Assets/Scripts/ViolettaScripts/InventoryScripts)
+9. Folosirea unui tool de AI: [DALL-E](https://labs.openai.com/) - pentru generarea unor imagini din joc
